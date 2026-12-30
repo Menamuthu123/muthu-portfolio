@@ -1,0 +1,201 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+
+<style>
+  .psl-page {
+    background: linear-gradient(135deg, #eef3fb, #f8faff);
+    padding: 55px 0;
+    color: #34435a;
+  }
+
+  .psl-container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 0 22px;
+  }
+
+  .psl-hero {
+    background: linear-gradient(120deg, #101b35, #244b83);
+    color: white;
+    padding: 55px 45px;
+    border-radius: 18px;
+    margin-bottom: 35px;
+    border-bottom: 5px solid #e7b653;
+  }
+
+  .psl-label {
+    color: #e7b653;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .psl-hero h1 {
+    font-size: 2.5rem;
+    font-weight: 750;
+    margin-bottom: 15px;
+  }
+
+  .psl-hero p {
+    color: #e0e8f5;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 800px;
+    margin-bottom: 0;
+  }
+
+  .psl-section {
+    background: rgba(255, 255, 255, 0.92);
+    padding: 32px 38px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+    border-left: 4px solid #3268c8;
+    box-shadow: 0 5px 18px rgba(25, 48, 85, 0.06);
+  }
+
+  .psl-section h3 {
+    color: #17345f;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+  }
+
+  .psl-section p {
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 0;
+    text-align: justify;
+  }
+
+  /* MOE Article Button */
+  .psl-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: linear-gradient(120deg, #244b83, #3268c8);
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(36, 75, 131, 0.18);
+    transition: 0.2s ease;
+  }
+
+  .psl-button:hover {
+    background: #101b35;
+    color: #e7b653;
+    transform: translateY(-2px);
+  }
+
+  .psl-footer {
+    text-align: center;
+    color: #77849a;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+    padding-top: 15px;
+  }
+
+  @media (max-width: 768px) {
+    .psl-page {
+      padding: 30px 0;
+    }
+
+    .psl-hero {
+      padding: 38px 25px;
+    }
+
+    .psl-hero h1 {
+      font-size: 2rem;
+    }
+
+    .psl-section {
+      padding: 25px 22px;
+    }
+
+    .psl-section p {
+      text-align: left;
+    }
+  }
+</style>
+
+<div class="psl-page">
+  <div class="psl-container">
+
+    <!-- Hero Section -->
+    <section class="psl-hero">
+      <div class="psl-label">
+        Empathy · Communication · Student Support
+      </div>
+
+      <h1>Peer Support Leader</h1>
+
+      <p>
+        My experience as a Peer Support Leader taught me the importance
+        of empathy, active listening and creating an environment where
+        others feel comfortable seeking support.
+      </p>
+    </section>
+
+    <!-- Supporting the School Community -->
+    <section class="psl-section">
+      <h3>Supporting the School Community</h3>
+
+      <p>
+        Serving as a Peer Support Leader, I learnt the importance of
+        promoting positive mental health within the school community.
+        Through this role, I developed a deeper appreciation of active
+        listening, empathy and communication while supporting fellow
+        students with their studies and emotional well-being.
+      </p>
+    </section>
+
+    <!-- Empathy and Communication -->
+    <section class="psl-section">
+      <h3>Empathy and Communication</h3>
+
+      <p>
+        I learnt that rather than simply providing advice on how to
+        cope, offering encouragement and listening with empathy are
+        key to helping someone feel comfortable enough to open up.
+        Through an interview with the Ministry of Education (MOE),
+        I had the opportunity to share how I applied the skills
+        developed through this experience when supporting others.
+      </p>
+
+      <a
+        href="https://www.schoolbag.edu.sg/story/meet-the-peer-supporters-lending-fellow-teens-a-listening-ear/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="psl-button">
+        Read MOE Newspaper Feature ↗
+      </a>
+    </section>
+
+    <!-- Personal Growth and Reflection -->
+    <section class="psl-section">
+      <h3>Personal Growth and Reflection</h3>
+
+      <p>
+        More importantly, this experience taught me to reflect on my
+        own shortcomings, learn from my mistakes and become a more
+        understanding individual. It showed me that leadership is
+        not simply about guiding others, but also about growing
+        through the people we support.
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <div class="psl-footer">
+      EMPATHY · UNDERSTANDING · ENCOURAGEMENT · GROWTH
+    </div>
+
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,196 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Muthumanickam Meyyappan</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+  /* =====================
+     GLOBAL RESET
+  ===================== */
+  html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #f9fafb;
+    color: #111827;
+  }
+
+  /* =====================
+     NAVBAR (TEAL THEME)
+  ===================== */
+  .navbar {
+    background: linear-gradient(90deg, #134e4a, #042f2e);
+    padding: 12px 0;
+    box-shadow: 0 2px 14px rgba(0,0,0,0.25);
+  }
+
+  .navbar-brand {
+    font-weight: 700;
+    font-size: 18px;
+    color: #fbbf24 !important; /* gold accent */
+    letter-spacing: 0.5px;
+  }
+
+  .nav-link {
+    color: #e6fffa !important;
+    font-weight: 500;
+    transition: 0.2s ease;
+  }
+
+  .nav-link:hover {
+    color: #fbbf24 !important;
+  }
+
+  /* =====================
+     MAIN CONTENT
+  ===================== */
+  main {
+    min-height: 75vh;
+  }
+
+  /* =====================
+     TYPOGRAPHY
+  ===================== */
+  p {
+    line-height: 1.7;
+    font-size: 16px;
+  }
+
+  h2 {
+    letter-spacing: -0.3px;
+  }
+
+  /* =====================
+     BUTTONS
+  ===================== */
+  .btn-primary {
+    background: #0f766e;
+    border: none;
+    border-radius: 10px;
+  }
+
+  .btn-primary:hover {
+    background: #115e59;
+  }
+
+  .btn-success {
+    background: #fbbf24;
+    color: #111827;
+    border: none;
+    border-radius: 10px;
+  }
+
+  .btn-success:hover {
+    background: #f59e0b;
+  }
+
+  /* =====================
+     CARDS
+  ===================== */
+  .card {
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    transition: 0.25s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.12);
+  }
+
+  /* =====================
+     FOOTER (TEAL THEME)
+  ===================== */
+  footer {
+    background: #042f2e;
+    color: #cbd5f5;
+    text-align: center;
+    padding: 22px;
+    margin-top: 60px;
+    font-size: 13px;
+    border-top: 1px solid #134e4a;
+  }
+
+  footer strong {
+    color: #fbbf24;
+  }
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid px-4">
+
+    <a class="navbar-brand" href="/">Muthumanickam Meyyappan</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="/academics">Academics</a></li>
+       <li class="nav-item">
+    <a class="nav-link" href="{% url 'leadership' %}">Leadership</a>
+</li>
+        <li class="nav-item"><a class="nav-link" href="/via">VIA</a></li>
+        <li class="nav-item">
+    <a class="nav-link" href="{% url 'cca' %}">CCA</a>
+</li>
+      <li class="nav-item">
+    <a class="nav-link" href="{% url 'peer_support_leader' %}">
+        Peer Support Leader
+    </a>
+</li>
+        <li class="nav-item"><a class="nav-link" href="/internships">Internships</a></li>
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE CONTENT -->
+<main class="w-100">
+  {% block content %}
+  {% endblock %}
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <strong>Muthumanickam Meyyappan</strong>
+  </div>
+  <div class="mt-1">
+    H2 Mathematics • H2 Biology • H2 Chemistry • H3 Mathematics • H1 Economics • General Paper
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

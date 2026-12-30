@@ -1,0 +1,180 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<style>
+  .cca-page {
+    background: linear-gradient(135deg, #eef3fb, #f8faff);
+    padding: 55px 0;
+    color: #34435a;
+  }
+
+  .cca-container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 0 22px;
+  }
+
+  .cca-hero {
+    background: linear-gradient(120deg, #101b35, #244b83);
+    color: white;
+    padding: 55px 45px;
+    border-radius: 18px;
+    margin-bottom: 35px;
+    border-bottom: 5px solid #e7b653;
+  }
+
+  .cca-label {
+    color: #e7b653;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .cca-hero h1 {
+    font-size: 2.5rem;
+    font-weight: 750;
+    margin-bottom: 15px;
+  }
+
+  .cca-hero p {
+    color: #e0e8f5;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 800px;
+    margin-bottom: 0;
+  }
+
+  .cca-section {
+    background: rgba(255, 255, 255, 0.92);
+    padding: 32px 38px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+    border-left: 4px solid #3268c8;
+    box-shadow: 0 5px 18px rgba(25, 48, 85, 0.06);
+  }
+
+  .cca-section h3 {
+    color: #17345f;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+  }
+
+  .cca-section p {
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 0;
+    text-align: justify;
+  }
+
+  .cca-footer {
+    text-align: center;
+    color: #77849a;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+    padding-top: 15px;
+  }
+
+  @media (max-width: 768px) {
+    .cca-page {
+      padding: 30px 0;
+    }
+
+    .cca-hero {
+      padding: 38px 25px;
+    }
+
+    .cca-hero h1 {
+      font-size: 2rem;
+    }
+
+    .cca-section {
+      padding: 25px 22px;
+    }
+
+    .cca-section p {
+      text-align: left;
+    }
+  }
+</style>
+
+<div class="cca-page">
+  <div class="cca-container">
+
+    <section class="cca-hero">
+      <div class="cca-label">Football · Teamwork · Resilience</div>
+      <h1>Co-Curricular Activities</h1>
+      <p>
+        My football journey has taught me the importance of perseverance,
+        self-reflection and continuing to contribute to a team, even
+        when circumstances change.
+      </p>
+    </section>
+
+    <section class="cca-section">
+      <h3>Football Journey and Achievements</h3>
+      <p>
+        I was recruited to National Junior College’s football team
+        through the Direct School Admission scheme, competing as a
+        defender in the fullback and centre-back positions. In
+        secondary school, I was part of the team that ended a
+        decade-long drought to clinch the PHS title. I also helped
+        train our goalkeeper, drawing on my own experience as a
+        former goalkeeper.
+      </p>
+    </section>
+
+    <section class="cca-section">
+      <h3>Overcoming Adversity</h3>
+      <p>
+        Before my first NSG season in junior college, I sustained a
+        ligament tear in my right ankle during a training tackle,
+        ruling me out of the squad. I initially struggled with being
+        unable to contribute to a team I had worked towards
+        representing. Recovery forced me to confront how much I had
+        associated my value with performing on the pitch.
+      </p>
+    </section>
+
+    <section class="cca-section">
+      <h3>Reflection and Personal Growth</h3>
+      <p>
+        Rather than allowing frustration to define my recovery, I
+        committed myself to rehabilitation, following my exercises
+        consistently, rebuilding my strength progressively, and
+        remaining involved in training by observing tactics and
+        supporting teammates. More significantly, the time away from
+        competition gave me space to examine my own shortcomings.
+        I became more willing to question my decisions, accept
+        criticism without defensiveness, and reflect on mistakes
+        rather than simply trying to correct their outcomes. I learnt
+        that improvement requires the humility to acknowledge what
+        I could have done better and the determination to act on it.
+      </p>
+    </section>
+
+    <section class="cca-section">
+      <h3>Returning and Contributing</h3>
+      <p>
+        Returning to the NSG team this year, I now help train our
+        goalkeepers, applying my experience to their technical and
+        tactical development. My injury changed how I understand
+        resilience: not simply as the ability to return, but as the
+        willingness to reflect, adapt, and continue contributing
+        meaningfully to others.
+      </p>
+    </section>
+
+    <div class="cca-footer">
+      PERSEVERANCE · TEAMWORK · RESILIENCE · GROWTH
+    </div>
+
+  </div>
+</div>
+
+{% endblock %}

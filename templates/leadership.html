@@ -1,0 +1,293 @@
+
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Student Council | My Portfolio{% endblock %}
+
+{% block content %}
+
+<style>
+:root {
+    --navy: #101b35;
+    --blue: #3268c8;
+    --gold: #e7b653;
+    --text: #34435a;
+    --muted: #77849a;
+    --border: #dce5f2;
+}
+
+.student-page {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #f0f4fc, #f8faff 55%, #edf3fc);
+    color: var(--text);
+    padding: 55px 25px 75px;
+    line-height: 1.85;
+    min-height: 100vh;
+}
+
+.student-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* HERO */
+
+.student-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 65px 55px;
+    border-radius: 22px;
+    color: white;
+    background: linear-gradient(125deg, #101b35, #1d3970 60%, #3268c8);
+    box-shadow: 0 14px 35px rgba(16, 27, 53, .16);
+    margin-bottom: 45px;
+}
+
+.student-hero::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 50%;
+    right: -90px;
+    top: -130px;
+    box-shadow:
+        0 0 0 30px rgba(255,255,255,.035),
+        0 0 0 60px rgba(255,255,255,.025);
+}
+
+.hero-label {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.student-hero h1 {
+    color: white;
+    font-size: clamp(36px, 5vw, 50px);
+    line-height: 1.2;
+    margin: 0 0 18px;
+    font-weight: 750;
+    position: relative;
+}
+
+.student-hero p {
+    color: #dce7fa;
+    max-width: 720px;
+    font-size: 16px;
+    margin: 0;
+    position: relative;
+}
+
+/* CONTENT */
+
+.student-section {
+    background: rgba(255,255,255,.88);
+    padding: 38px 42px;
+    border-radius: 18px;
+    border: 1px solid rgba(220,229,242,.9);
+    margin-bottom: 28px;
+    box-shadow: 0 7px 24px rgba(27,49,86,.045);
+}
+
+.student-section h2 {
+    color: var(--navy);
+    font-size: 24px;
+    margin: 0 0 22px;
+    padding-bottom: 14px;
+    border-bottom: 2px solid #e6edf8;
+    border-left: 5px solid var(--gold);
+    padding-left: 17px;
+}
+
+.student-section p {
+    color: #536176;
+    font-size: 15px;
+    margin: 0 0 20px;
+    text-align: justify;
+}
+
+.student-section p:last-child {
+    margin-bottom: 0;
+}
+
+/* REFLECTION */
+
+.leadership-reflection {
+    background: linear-gradient(110deg, #fff8e9, #fffdf7);
+    border-left: 4px solid var(--gold);
+    padding: 28px 32px;
+    border-radius: 12px;
+    margin-top: 35px;
+}
+
+.leadership-reflection h3 {
+    color: #75551c;
+    font-size: 17px;
+    margin: 0 0 12px;
+}
+
+.leadership-reflection p {
+    color: #77684c;
+    margin: 0;
+    font-size: 15px;
+    text-align: justify;
+}
+
+/* FOOTER */
+
+.student-footer {
+    text-align: center;
+    padding: 22px;
+    color: #8490a3;
+    font-size: 12px;
+    letter-spacing: 2px;
+    background: #e8eef9;
+    border-radius: 10px;
+    margin-top: 35px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .student-page {
+        padding: 30px 14px 50px;
+    }
+
+    .student-hero {
+        padding: 42px 25px;
+        border-radius: 17px;
+    }
+
+    .student-section {
+        padding: 25px 20px;
+    }
+
+    .student-hero h1 {
+        font-size: 35px;
+    }
+
+    .student-section h2 {
+        font-size: 21px;
+    }
+
+    .student-section p,
+    .leadership-reflection p {
+        text-align: left;
+    }
+
+    .leadership-reflection {
+        padding: 22px;
+    }
+}
+</style>
+
+
+<main class="student-page">
+<div class="student-container">
+
+    <!-- HERO -->
+
+    <header class="student-hero">
+        <div class="hero-label">Leadership & Service</div>
+
+        <h1>Student Council</h1>
+
+        <p>
+            My journey in student leadership has taught me the importance
+            of responsibility, collaboration and humility in bringing
+            people together towards a common purpose.
+        </p>
+    </header>
+
+
+    <!-- SECONDARY SCHOOL -->
+
+    <section class="student-section">
+
+        <h2>Leadership Beginnings</h2>
+
+        <p>
+            My involvement in student leadership began in secondary school,
+            where I served as a councillor from Secondary 3. I was also
+            invited to interview for the Peer Support Leader role and later
+            shared my experiences through an article, which allowed me to
+            reflect on challenges I had faced and offer perspectives that
+            might help others.
+        </p>
+
+    </section>
+
+
+    <!-- JUNIOR COLLEGE -->
+
+    <section class="student-section">
+
+        <h2>NJC Student Council</h2>
+
+        <p>
+            I continued this journey in junior college through the NJC
+            Student Council, serving on the Selections and Investiture
+            subcommittees. I was involved in planning and executing two
+            major events in the council calendar: Selections, which shapes
+            the incoming cohort of student leaders, and Investiture, which
+            marks their formal induction. The planning process required
+            far more than completing assigned tasks. I had to coordinate
+            across different teams, communicate with various stakeholders,
+            manage competing timelines and ensure that small details did
+            not compromise the wider event. Balancing these responsibilities
+            alongside my academic and sporting commitments also forced me
+            to become more deliberate with my time and more accountable
+            for the commitments I made.
+        </p>
+
+    </section>
+
+
+    <!-- LEADERSHIP REFLECTION -->
+
+    <section class="student-section">
+
+        <h2>My Leadership Development</h2>
+
+        <p>
+            More importantly, working with others challenged me to reconsider
+            what I believed leadership meant. I learnt that being responsible
+            for an outcome does not mean insisting on my own approach. When
+            disagreements arose, I had to listen, compromise and sometimes
+            concede that another perspective was better. I also became more
+            comfortable acknowledging when I had made mistakes, rather than
+            becoming defensive, and using those mistakes to change how I
+            approached subsequent tasks. These experiences gradually made
+            me more receptive to feedback and more conscious of how my
+            actions affected those around me.
+        </p>
+
+        <div class="leadership-reflection">
+            <h3>My Leadership Philosophy</h3>
+
+            <p>
+                I now see leadership less as authority and more as the
+                ability to take responsibility, adapt, and bring people
+                together towards a common purpose. This is an understanding
+                I hope to carry into medicine, where effective leadership
+                depends on both judgement and humility.
+            </p>
+        </div>
+
+    </section>
+
+
+    <footer class="student-footer">
+        LEADERSHIP · RESPONSIBILITY · SERVICE
+    </footer>
+
+</div>
+</main>
+
+{% endblock %}

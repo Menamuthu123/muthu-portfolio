@@ -1,0 +1,254 @@
+
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="py-3" style="
+  background: linear-gradient(135deg, #1e3a8a, #1e40af, #0f172a);
+  color: white;
+  width: 100%;
+">
+
+  <div class="container-fluid px-5">
+    <div class="row align-items-center g-3">
+
+      <!-- IMAGE -->
+      <div class="col-md-5 text-center">
+        <img src="{% static 'images/muthu.jpg' %}"
+             class="img-fluid rounded shadow"
+             style="max-height: 240px; width: auto; object-fit: cover;">
+      </div>
+
+      <!-- TEXT -->
+      <div class="col-md-7">
+
+        <h1 class="fw-bold display-6 mb-2">My Portfolio</h1>
+
+        <p class="mt-1 mb-2 text-light">
+          This portfolio showcases my academic journey, co-curricular achievements, leadership experiences and personal development throughout my school years. It highlights my studies in H2 Mathematics, Biology and Chemistry, H3 Mathematics, H1 Economics and General Paper (passed), alongside my involvement in football, Student Council, community service and four years of service as a Peer Support Leader in secondary school. Through these experiences, I hope to demonstrate my commitment to continuous learning, teamwork, leadership and making a positive contribution to the school community.
+        </p>
+
+        <p class="text-light mb-2">
+          It highlights my leadership, sporting excellence, and community involvement through Student Council,
+          Values in Action (VIA), volunteer work, and national-level football (DSA admission).
+        </p>
+
+        <div class="mt-2">
+          <a href="#sections" class="btn btn-primary btn-sm me-2">Explore Portfolio</a>
+          <a href="/contact/" class="btn btn-outline-light btn-sm">Contact</a>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ABOUT + CV -->
+<section class="py-4" style="background:#CFFAFE;">
+
+  <div class="container">
+
+    <div class="row align-items-center gx-2 gy-3">
+      <!-- ABOUT ME -->
+      <div class="col-lg-9">
+        <h2 class="fw-bold mb-3" style="color:#800000;">
+          About Me
+        </h2>
+
+        <p class="text-muted mb-0" style="line-height:1.8; text-align:justify;">
+          Having completed my A-Level studies at National Junior College, pursuing H2 Mathematics, Biology and Chemistry, H3 Mathematics and H1 Economics, I look forward to the next chapter of my journey as I prepare to enlist in the Singapore Armed Forces for National Service on 5 January 2027. Throughout my school years, I have developed a strong interest in science and mathematics while actively contributing to leadership, sports and community service. Serving as a Student Council member and Peer Support Leader for four years in secondary school has strengthened my teamwork, sense of responsibility and commitment to supporting others. My football journey through Direct School Admission (DSA) and national-level representation has further developed my discipline, resilience and perseverance. These experiences have shaped me into a responsible individual who values continuous learning, personal growth and positive contributions to the community.
+        </p>
+
+      </div>
+
+      <!-- CV -->
+      <div class="col-lg-3">
+
+        <div class="ps-lg-2">
+
+          <h5 class="fw-bold mb-2" style="color:#800000;">
+            My Curriculum Vitae
+          </h5>
+
+          <p class="text-muted small mb-3">
+            View my Resume
+          </p>
+
+          <a href="{% static 'files/muthucv.pdf' %}"
+             class="btn btn-primary btn-sm"
+             download>
+            <i class="bi bi-download me-2"></i> Download CV
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PORTFOLIO SECTIONS -->
+<section class="py-5" id="sections" style="background:#f8fafc;">
+
+  <div class="container">
+
+    <h2 class="text-center fw-bold mb-4" style="color:#1e3a8a;">
+      Portfolio Sections
+    </h2>
+
+    <!-- PORTFOLIO CARDS -->
+    <div class="row g-3">
+
+      <!-- Academics -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card p-4 section-card">
+          <h5>Academics</h5>
+          <p class="text-muted">H2 & H3 subjects and academic progress.</p>
+          <a href="/academics" class="btn btn-primary btn-sm mt-auto">View</a>
+        </div>
+      </div>
+
+      <!-- CCA -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card p-4 section-card">
+          <h5>CCA (Football)</h5>
+          <p class="text-muted">National-level Football Athlete (DSA).</p>
+          <a href="/cca" class="btn btn-primary btn-sm mt-auto">View</a>
+        </div>
+      </div>
+
+      <!-- Student Council -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card p-4 section-card">
+          <h5>Student Council</h5>
+          <p class="text-muted">Leadership and student representation.</p>
+          <a href="/leadership" class="btn btn-primary btn-sm mt-auto">View</a>
+        </div>
+      </div>
+
+      <!-- VIA -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card p-4 section-card">
+          <h5>VIA</h5>
+          <p class="text-muted">Community service and volunteering.</p>
+          <a href="/via" class="btn btn-primary btn-sm mt-auto">View</a>
+        </div>
+      </div>
+
+      <!-- Internships -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card p-4 section-card">
+          <h5>Internships</h5>
+          <p class="text-muted">Work experience and exposure.</p>
+          <a href="/internships" class="btn btn-primary btn-sm mt-auto">View</a>
+        </div>
+      </div>
+
+      <!-- Peer Support Leader -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card p-4 section-card">
+          <h5>Peer Support Leader</h5>
+          <p class="text-muted">Supporting fellow students and promoting a positive school environment.</p>
+          <a href="/peer-support-leader" class="btn btn-primary btn-sm mt-auto">View</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- STYLE FIXES -->
+<style>
+
+/* SECTION SPACING */
+section {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* HERO SPACING */
+section:first-of-type {
+  padding-top: 1.5rem !important;
+  padding-bottom: 1.5rem !important;
+}
+
+section:first-of-type p {
+  line-height: 1.55;
+}
+
+/* TEXT */
+.text-muted {
+  line-height: 1.6;
+}
+
+/* CARD STYLE */
+.section-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e0e7ff;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(30, 58, 138, 0.08);
+  transition: 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 190px;
+}
+
+/* TOP ACCENT LINE */
+.section-card::before {
+  content: "";
+  height: 4px;
+  width: 100%;
+  background: linear-gradient(90deg, #1e3a8a, #2563eb);
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* CARD TEXT */
+.section-card h5 {
+  color: #1e3a8a;
+}
+
+/* HOVER EFFECT */
+.section-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(30, 58, 138, 0.18);
+}
+
+/* BUTTON POLISH */
+.btn {
+  border-radius: 8px;
+}
+
+/* MOBILE SPACING */
+@media (max-width: 767px) {
+
+  .container-fluid.px-5 {
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+  }
+
+  .portfolio-about {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+}
+
+</style>
+{% endblock %}

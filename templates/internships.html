@@ -1,0 +1,295 @@
+
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<style>
+  .intern-page {
+    background: linear-gradient(135deg, #eef3fb, #f8faff);
+    padding: 55px 0;
+    color: #34435a;
+  }
+
+  .intern-container {
+    max-width: 1050px;
+    margin: auto;
+    padding: 0 22px;
+  }
+
+  /* Hero */
+  .intern-hero {
+    background: linear-gradient(120deg, #101b35, #3268c8, #5479b5);
+    color: white;
+    padding: 55px 45px;
+    border-radius: 18px;
+    margin-bottom: 35px;
+    border-bottom: 5px solid #e7b653;
+    box-shadow: 0 8px 25px rgba(25, 48, 85, 0.12);
+  }
+
+  .intern-label {
+    color: #f5cf7a;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+
+  .intern-hero h1 {
+    font-size: 2.5rem;
+    font-weight: 750;
+    margin-bottom: 15px;
+  }
+
+  .intern-hero p {
+    color: #e0e8f5;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 800px;
+    margin-bottom: 0;
+  }
+
+  /* Internship sections */
+  .intern-section {
+    padding: 34px 38px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 18px rgba(25, 48, 85, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .intern-section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 24px rgba(25, 48, 85, 0.10);
+  }
+
+  .intern-section h3 {
+    font-size: 1.4rem;
+    font-weight: 750;
+    margin-bottom: 10px;
+  }
+
+  .intern-role {
+    font-weight: 650;
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+  }
+
+  .intern-section p.description {
+    font-size: 1rem;
+    line-height: 1.9;
+    margin-bottom: 0;
+    text-align: justify;
+    color: #34435a;
+  }
+
+  /* Individual colour themes */
+  .hospital {
+    background: linear-gradient(135deg, #e5efff, #f2f6ff);
+    border-left: 5px solid #3268c8;
+  }
+
+  .hospital h3 {
+    color: #194b91;
+  }
+
+  .hospital .intern-role {
+    color: #3268c8;
+  }
+
+  .polyclinic {
+    background: linear-gradient(135deg, #e2f3ed, #f2faf6);
+    border-left: 5px solid #399879;
+  }
+
+  .polyclinic h3 {
+    color: #246c55;
+  }
+
+  .polyclinic .intern-role {
+    color: #399879;
+  }
+
+  .clinic {
+    background: linear-gradient(135deg, #fff0dc, #fff8ed);
+    border-left: 5px solid #d99a45;
+  }
+
+  .clinic h3 {
+    color: #95601e;
+  }
+
+  .clinic .intern-role {
+    color: #b57b2c;
+  }
+
+  /* Closing statement */
+  .intern-highlight {
+    background: linear-gradient(120deg, #eee8f8, #f7f2fc);
+    border-left: 5px solid #9271bd;
+    border-radius: 14px;
+    padding: 25px 30px;
+    margin-top: 10px;
+    text-align: center;
+  }
+
+  .intern-highlight p {
+    color: #654b83;
+    font-weight: 650;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0;
+  }
+
+  .intern-footer {
+    text-align: center;
+    color: #77849a;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+    padding-top: 25px;
+  }
+
+  @media (max-width: 768px) {
+    .intern-page {
+      padding: 30px 0;
+    }
+
+    .intern-hero {
+      padding: 38px 25px;
+    }
+
+    .intern-hero h1 {
+      font-size: 2rem;
+    }
+
+    .intern-section {
+      padding: 25px 22px;
+    }
+
+    .intern-section p.description {
+      text-align: left;
+    }
+  }
+</style>
+
+<div class="intern-page">
+  <div class="intern-container">
+
+    <!-- Hero -->
+    <section class="intern-hero">
+      <div class="intern-label">
+        Healthcare Exposure · Clinical Learning · Professional Development
+      </div>
+
+      <h1>Internships & Clinical Exposure</h1>
+
+      <p>
+        My clinical attachments and internships have provided opportunities
+        to observe healthcare professionals across different settings,
+        deepen my understanding of patient care and explore the
+        interdisciplinary nature of healthcare.
+      </p>
+    </section>
+
+    <!-- Singapore General Hospital -->
+    <section class="intern-section hospital">
+      <h3>Sengkang General Hospital (SingHealth)</h3>
+
+      <div class="intern-role">
+        Clinical Job Shadowing Programme | 1–3 December 2026
+      </div>
+
+      <p class="description">
+        Completed a three-day clinical job-shadowing programme, gaining
+        exposure to hospital operations and multidisciplinary healthcare
+        teams. Observed daily ward rounds and explored various clinical
+        and allied health departments, including Speech Therapy,
+        Pharmacy, Radiography, Physiotherapy, Occupational Therapy,
+        Medical Social Services and Nursing. Particularly insightful
+        was a two-hour attachment with the Pharmacy department, where
+        I learnt about different medication categories, emerging
+        pharmaceutical developments, medication preparation, packaging,
+        labelling and verification processes. This highlighted the
+        importance of precision, safety and accountability in medication
+        management. Exposure to the different departments broadened my
+        understanding of how healthcare professionals collaborate across
+        disciplines to provide comprehensive patient care, while showing
+        me that effective healthcare extends well beyond the doctor's
+        consultation.
+      </p>
+    </section>
+
+    <!-- Clementi Polyclinic -->
+    <section class="intern-section polyclinic">
+      <h3>National University Polyclinics – Clementi Polyclinic</h3>
+
+      <div class="intern-role">
+        Observational Clinical Attachment | 23 December 2026
+      </div>
+
+      <p class="description">
+        Completed an observational attachment with the paediatrics team,
+        gaining insights into primary healthcare and the management of
+        younger patients. Observed interactions between healthcare
+        professionals, children and their parents, developing an
+        appreciation of the importance of adapting communication to
+        different ages and levels of understanding. Learnt about the
+        careful administration of injections, commonly prescribed
+        medications and the considerations involved in paediatric care.
+        I also gained exposure to polyclinic services, including
+        Diabetic Retinal Photography (DRP), Diabetic Foot Screening
+        (DFS), laboratory investigations and X-ray services. This
+        experience strengthened my appreciation of the importance of
+        patience, empathy and clear communication in building trust
+        with patients and their families.
+      </p>
+    </section>
+
+    <!-- GP Internship -->
+    <section class="intern-section clinic">
+      <h3>Toa Payoh North Clinic & Surgery</h3>
+
+      <div class="intern-role">
+        General Practice (GP) Internship | 2 Weeks | June 2026
+      </div>
+
+      <p class="description">
+        Completed a two-week internship at a community-based general
+        practice, gaining first-hand exposure to the daily
+        responsibilities of general practitioners. Observed patient
+        consultations, clinical assessments and a surgical procedure,
+        gaining insights into the practical application of medical
+        knowledge in diagnosing and managing patients. I also explored
+        commonly used medications, pharmaceutical developments, patent
+        considerations in the pharmaceutical industry and emerging
+        injectable treatments with potential therapeutic applications.
+        Learning about the development, availability and clinical
+        applications of different drugs sparked my curiosity about
+        the intersection of medicine, pharmacology and biomedical
+        innovation. The experience strengthened my understanding of
+        the importance of patient communication, confidentiality,
+        professionalism and continuity of care, while exposing me
+        to the breadth of responsibilities involved in community
+        healthcare.
+      </p>
+    </section>
+
+    <div class="intern-highlight">
+      <p>
+        Each experience has broadened my understanding of healthcare,
+        from clinical practice and patient interaction to pharmaceutical
+        innovation and multidisciplinary collaboration.
+      </p>
+    </div>
+
+    <div class="intern-footer">
+      CLINICAL EXPOSURE · SCIENTIFIC CURIOSITY · PATIENT CARE · LEARNING
+    </div>
+
+  </div>
+</div>
+
+{% endblock %}

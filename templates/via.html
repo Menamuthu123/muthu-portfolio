@@ -1,0 +1,320 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+
+<style>
+    .via-page {
+        background: linear-gradient(135deg, #eef4ff, #f8faff, #f4f0ff);
+        min-height: 100vh;
+        padding: 35px 20px 55px;
+    }
+
+    .via-container {
+        max-width: 1050px;
+        margin: auto;
+    }
+
+    /* Hero */
+    .via-hero {
+        background: linear-gradient(120deg, #101b35, #244b83, #3268c8);
+        color: white;
+        padding: 38px 40px;
+        border-radius: 18px;
+        margin-bottom: 28px;
+        box-shadow: 0 10px 25px rgba(16, 27, 53, 0.16);
+    }
+
+    .via-label {
+        color: #f1c979;
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+    }
+
+    .via-hero h1 {
+        font-size: 2.2rem;
+        font-weight: 800;
+        margin-bottom: 12px;
+    }
+
+    .via-hero p {
+        color: #e4edff;
+        line-height: 1.7;
+        margin: 0;
+        max-width: 800px;
+    }
+
+    /* General sections */
+    .via-section {
+        padding: 26px 32px;
+        border-radius: 14px;
+        margin-bottom: 20px;
+        box-shadow: 0 7px 20px rgba(40, 60, 90, 0.06);
+        border-left: 5px solid;
+    }
+
+    .via-section h3,
+    .via-feature h3 {
+        font-size: 1.2rem;
+        font-weight: 800;
+        margin-bottom: 14px;
+    }
+
+    .via-section p,
+    .via-feature p {
+        line-height: 1.8;
+        margin-bottom: 12px;
+    }
+
+    .via-section p:last-child,
+    .via-feature p:last-child {
+        margin-bottom: 0;
+    }
+
+    /* Different colours within the page */
+    .community {
+        background: #ffffff;
+        border-color: #4778c7;
+    }
+
+    .community h3 {
+        color: #244b83;
+    }
+
+    .initiative {
+        background: #edf8f3;
+        border-color: #59a88b;
+    }
+
+    .initiative h3 {
+        color: #28765c;
+    }
+
+    .environment {
+        background: #f0f1ff;
+        border-color: #8582cf;
+    }
+
+    .environment h3 {
+        color: #55519a;
+    }
+
+    .support {
+        background: #fff0f4;
+        border-color: #d77c9c;
+    }
+
+    .support h3 {
+        color: #a64f70;
+    }
+
+    /* Separate exam care-pack feature */
+    .via-feature {
+        background: linear-gradient(135deg, #fff4e8, #fffaf2);
+        border-left: 5px solid #e6a45c;
+        border-radius: 14px;
+        padding: 28px 32px;
+        margin-bottom: 20px;
+        box-shadow: 0 8px 22px rgba(70, 55, 35, 0.07);
+    }
+
+    .via-feature h3 {
+        color: #8b5527;
+    }
+
+    .via-feature p {
+        color: #5b4b3c;
+    }
+
+    /* Instagram button */
+    .via-button {
+        display: inline-block;
+        margin-top: 18px;
+        padding: 12px 22px;
+        background: linear-gradient(120deg, #244b83, #3268c8);
+        color: white;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 0.9rem;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(36, 75, 131, 0.18);
+        transition: 0.2s ease;
+    }
+
+    .via-button:hover {
+        background: #101b35;
+        color: #e7b653;
+        transform: translateY(-2px);
+    }
+
+    /* Footer */
+    .via-footer {
+        text-align: center;
+        color: #71809a;
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 2px;
+        padding-top: 12px;
+    }
+
+    @media (max-width: 768px) {
+        .via-page {
+            padding: 20px 12px 35px;
+        }
+
+        .via-hero {
+            padding: 28px 24px;
+        }
+
+        .via-hero h1 {
+            font-size: 1.8rem;
+        }
+
+        .via-section,
+        .via-feature {
+            padding: 22px;
+        }
+    }
+</style>
+
+<div class="via-page">
+    <div class="via-container">
+
+        <!-- HERO -->
+        <div class="via-hero">
+            <div class="via-label">Community Involvement</div>
+            <h1>Volunteering & Community Service</h1>
+            <p>
+                My involvement in community service has shaped my understanding
+                of empathy, responsibility and the importance of contributing
+                meaningfully to the communities around me.
+            </p>
+        </div>
+
+        <!-- COMMUNITY INVOLVEMENT -->
+        <section class="via-section community">
+            <h3>Community Involvement</h3>
+
+            <p>
+                My involvement in community service has shaped my understanding
+                that meaningful contribution comes from recognising what others
+                need and taking responsibility for acting on it. Since secondary
+                school, I have been involved with Bishan Community Centre and
+                the Bishan Residents Network. My involvement in National Day
+                preparations began with putting up flags and helping to decorate
+                the neighbourhood. Over time, I came to appreciate how these
+                small efforts contributed to a shared sense of celebration
+                among residents.
+            </p>
+        </section>
+
+        <!-- INITIATIVE AND COMMUNITY BUILDING -->
+        <section class="via-section initiative">
+            <h3>Initiative and Community Building</h3>
+
+            <p>
+                This grew into a desire to create opportunities for people to
+                connect. Through the Residents Network, I initiated and hosted
+                an Indian New Year celebration, introducing traditional games,
+                dance, art and rangoli competitions. Rather than simply
+                organising an event, I wanted residents to experience aspects
+                of Indian culture together.
+            </p>
+
+            <p>
+                I also worked with my mother to start "Walk and Clean",
+                combining exercise, environmental responsibility and family
+                participation. Seeing families come together to care for their
+                neighbourhood showed me that community initiatives can be both
+                meaningful and accessible.
+            </p>
+        </section>
+
+        <!-- ENVIRONMENTAL AND SOCIAL OUTREACH -->
+        <section class="via-section environment">
+            <h3>Environmental and Social Outreach</h3>
+
+            <p>
+                My experiences with the Bishan Youth Network and Youth Corps
+                Singapore further broadened my understanding of service.
+                Tree planting on Pulau Ubin and a kayak clean-up along Marina
+                Bay exposed me to environmental responsibilities beyond my
+                immediate neighbourhood.
+            </p>
+
+            <p>
+                Through the Exercise Programme with Migrant Brothers, I played
+                volleyball, accompanied migrant workers on outings to Sentosa,
+                distributed care packs and shared basic healthcare advice.
+                Building friendships through these activities helped me
+                recognise that service is not only about providing assistance,
+                but also about making people feel valued and included.
+            </p>
+        </section>
+
+        <!-- EXAM CARE PACK INITIATIVE -->
+        <section class="via-feature">
+            <h3>Supporting Students During Exam Season</h3>
+
+            <p>
+                Through the Bishan Youth Network, I was involved in a community
+                initiative to support students in Bishan East–Sin Ming during
+                their examination period. Care packs containing small treats
+                and useful items were prepared and distributed to encourage
+                students and remind them that their efforts extend beyond
+                academic results.
+            </p>
+
+            <p>
+                Being part of this initiative allowed me to contribute to the
+                well-being of younger members of the community in a simple
+                but meaningful way. It also reinforced my belief that community
+                service is not always about making large contributions;
+                sometimes, a small gesture of encouragement can make someone
+                feel supported and appreciated.
+            </p>
+
+            <a
+                href="https://www.instagram.com/reel/DdVFR5aJxdW/?knvt=ODY1cmlsYzZ1eHh4"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="via-button">
+                View Community Feature on Instagram ↗
+            </a>
+        </section>
+
+        <!-- SUPPORTING AND EMPOWERING OTHERS -->
+        <section class="via-section support">
+            <h3>Supporting and Empowering Others</h3>
+
+            <p>
+                At Pathlight School, I learnt that supporting others requires
+                adaptability. When students struggled with my pace or
+                explanations, I adjusted my teaching rather than expecting
+                them to adapt to me.
+            </p>
+
+            <p>
+                Through these experiences, I have become more attentive to
+                the needs of others, more willing to take initiative and more
+                comfortable working with people different from myself.
+                Volunteering has shaped me into someone who listens more
+                carefully, takes greater responsibility for my actions and
+                understands that even small, consistent efforts can have a
+                meaningful impact on others.
+            </p>
+        </section>
+
+        <!-- FOOTER -->
+        <div class="via-footer">
+            SERVICE · INITIATIVE · EMPATHY · COMMUNITY
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}
+

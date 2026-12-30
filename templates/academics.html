@@ -1,0 +1,347 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Academics | My Portfolio{% endblock %}
+
+{% block content %}
+
+<style>
+:root {
+    --navy: #101b35;
+    --blue: #3268c8;
+    --gold: #e7b653;
+    --text: #34435a;
+    --muted: #77849a;
+    --border: #dce5f2;
+}
+
+.academics-page {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #f0f4fc, #f8faff 55%, #edf3fc);
+    color: var(--text);
+    padding: 55px 25px 75px;
+    line-height: 1.8;
+    min-height: 100vh;
+}
+
+.academics-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* HERO */
+
+.academics-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 65px 55px;
+    border-radius: 22px;
+    color: white;
+    background: linear-gradient(125deg, #101b35, #1d3970 60%, #3268c8);
+    box-shadow: 0 14px 35px rgba(16, 27, 53, .16);
+    margin-bottom: 40px;
+}
+
+.academics-hero::before {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 50%;
+    right: -90px;
+    top: -130px;
+    box-shadow:
+        0 0 0 30px rgba(255,255,255,.035),
+        0 0 0 60px rgba(255,255,255,.025);
+}
+
+.hero-label {
+    color: var(--gold);
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.academics-hero h1 {
+    color: white;
+    font-size: clamp(36px, 5vw, 50px);
+    line-height: 1.2;
+    margin: 0 0 18px;
+    font-weight: 750;
+    position: relative;
+}
+
+.academics-hero p {
+    color: #dce7fa;
+    max-width: 700px;
+    font-size: 16px;
+    margin: 0;
+    position: relative;
+}
+
+/* SECTIONS */
+
+.academic-section {
+    background: rgba(255,255,255,.88);
+    padding: 38px 42px;
+    border-radius: 18px;
+    border: 1px solid rgba(220,229,242,.9);
+    margin-bottom: 28px;
+    box-shadow: 0 7px 24px rgba(27,49,86,.045);
+}
+
+.section-top {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #e6edf8;
+    border-left: 5px solid var(--gold);
+    padding-left: 17px;
+}
+
+.section-title h2 {
+    color: var(--navy);
+    font-size: 26px;
+    margin: 0 0 3px;
+}
+
+.section-title span {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.academic-section p {
+    color: #536176;
+    font-size: 15px;
+    margin: 0 0 17px;
+    text-align: justify;
+}
+
+.academic-section strong {
+    color: #2457a6;
+}
+
+/* ACHIEVEMENTS */
+
+.subheading {
+    margin: 30px 0 15px;
+    padding: 10px 15px;
+    background: #edf3ff;
+    border-left: 4px solid var(--blue);
+    border-radius: 5px;
+}
+
+.subheading h3 {
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--navy);
+    margin: 0;
+}
+
+.academic-list {
+    padding-left: 24px;
+    margin: 10px 0 0;
+}
+
+.academic-list li {
+    color: #536176;
+    font-size: 15px;
+    line-height: 1.85;
+    margin-bottom: 12px;
+    padding-left: 5px;
+}
+
+.academic-list li::marker {
+    color: var(--blue);
+}
+
+/* FOOTER */
+
+.academic-end {
+    text-align: center;
+    padding: 22px;
+    color: #8490a3;
+    font-size: 12px;
+    letter-spacing: 2px;
+    background: #e8eef9;
+    border-radius: 10px;
+    margin-top: 35px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .academics-page {
+        padding: 30px 14px 50px;
+    }
+
+    .academics-hero {
+        padding: 42px 25px;
+        border-radius: 17px;
+    }
+
+    .academic-section {
+        padding: 25px 20px;
+    }
+
+    .academics-hero h1 {
+        font-size: 35px;
+    }
+
+    .section-title h2 {
+        font-size: 22px;
+    }
+
+    .academic-section p {
+        text-align: left;
+    }
+}
+</style>
+
+
+<main class="academics-page">
+<div class="academics-container">
+
+    <header class="academics-hero">
+        <div class="hero-label">Education & Development</div>
+
+        <h1>Academic Journey</h1>
+
+        <p>
+            A journey shaped by intellectual curiosity, perseverance
+            and a commitment to exploring the connections between
+            mathematics, biological sciences and scientific discovery.
+        </p>
+    </header>
+
+
+    <!-- SECONDARY SCHOOL -->
+
+    <section class="academic-section">
+
+        <div class="section-top">
+            <div class="section-title">
+                <h2>Presbyterian High School</h2>
+                <span>2021 – 2024 · Express Stream</span>
+            </div>
+        </div>
+
+        <p>
+            I was a conscientious and committed student who valued learning and academic growth. I approached challenges with resilience and took responsibility for my own learning. Through consistent effort, attentiveness in class and a willingness to address my weaknesses, I gradually developed more effective study habits and made meaningful academic progress. This dedication was recognised through the **MOE Good Progress Award in 2023**.
+        </p>
+
+        <div class="subheading">
+            <h3>Achievements & Recognition</h3>
+        </div>
+
+        <ul class="academic-list">
+
+            <li>
+                Received the <strong>Edusave Certificate of Academic
+                Achievement</strong> from Presbyterian High School in 2023.
+            </li>
+
+            <li>
+                Awarded the <strong>Edusave Award for Achievement,
+                Good Leadership and Service (EAGLES)</strong> in 2024,
+                awarded in January 2025.
+            </li>
+
+            <li>
+                Selected to represent my school in the
+                <strong>Australian Mathematics Competition</strong>
+                and <strong>Singapore Mathematical Olympiad</strong>
+                in 2022 and 2023, earning certificates of proficiency
+                for my efforts.
+            </li>
+
+            <li>
+                Received a participation award in the
+                <strong>Chemistry Olympiad</strong> in 2024.
+            </li>
+
+            <li>
+                Achieved a second-place individual award in the
+                <strong>National Tamil Thirukkural Vizha Literary
+                Competition</strong> in 2022.
+            </li>
+
+            <li>
+                Won a <strong>Bronze Medal</strong> in the Book Trailer
+                (English) Competition as part of the
+                <strong>National Schools Literature Festival</strong>
+                in 2021.
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- JUNIOR COLLEGE -->
+
+    <section class="academic-section">
+
+        <div class="section-top">
+            <div class="section-title">
+                <h2>National Junior College</h2>
+                <span>2025 – 2026 · GCE A-Level Curriculum</span>
+            </div>
+        </div>
+
+        <p>
+            At National Junior College, I continued to challenge
+            myself academically through a rigorous A-Level curriculum
+            comprising H2 Mathematics, Biology and Chemistry,
+            alongside H3 Mathematics. I also undertook General Paper
+            and Economics at H1 level and successfully completed
+            the Project Work component.
+        </p>
+
+        <p>
+            My mathematical aptitude was reflected in my consistent
+            attainment of an <strong>A grades in H2 Mathematics
+            before the preliminary examinations</strong>. In H2 Biology,
+            I attained grades ranging from consistent A to B, while my performance
+            in H2 Chemistry ranged from A to C. These experiences
+            strengthened my analytical reasoning, quantitative aptitude
+            and understanding of complex scientific concepts.
+        </p>
+
+        <p>
+            My decision to undertake H3 Mathematics further
+            demonstrated my willingness to venture beyond the
+            standard curriculum and explore advanced mathematical
+            concepts. Through my studies, I developed a
+            multidisciplinary academic foundation spanning
+            mathematics, biological sciences and chemistry.
+        </p>
+
+        <div class="subheading">
+            <h3>Additional Academic Experience</h3>
+        </div>
+
+        <p>
+            Through Project Work, I developed collaborative,
+            communication and critical-thinking skills through
+            team-based academic work.
+        </p>
+
+    </section>
+
+
+    <footer class="academic-end">
+        ACADEMIC JOURNEY · 2021 – 2026
+    </footer>
+
+</div>
+</main>
+
+{% endblock %}
+

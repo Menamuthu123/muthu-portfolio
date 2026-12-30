@@ -1,0 +1,19 @@
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Django database
+db.sqlite3
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
